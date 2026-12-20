@@ -21,3 +21,14 @@ The renderer interpolated each grid, added synthetic fine relief and shaded it w
 The Unreal project registers Arrival in DefaultGame.ini. For a packaged build on a platform with MP4 startup movie support, launch once and let the title fade out, then relaunch and click during playback to check skipping. The level must finish loading before control passes to the player. Check audio and the transition on the target Mac. Editor viewport play and the Python browser preview are outside this playback path.
 
 The compressed film is below the repository’s 5 MiB limit and has a single path exception in .gitattributes so plain clones receive playable bytes. Keep larger future masters outside the repository or use LFS.
+
+## Borealis · optional second film
+
+[Watch Borealis](../unreal/Content/Movies/Borealis.mp4) (28 seconds). Arrival remains the single startup movie. To preview this alternative alone in a local packaged build, replace Arrival with Borealis in the StartupMovies entry before packaging.
+
+* **00–10 s** — Planum Boreum and Chasma Boreale. The [north polar spiral troughs](https://science.nasa.gov/resource/northern-ice-cap-of-mars/) and [ice-free valley floor](https://science.nasa.gov/photojournal/chasma-boreale-false-color/) inform the material contrast.
+* **10–16 s** — A procedural interpretation of [Olympia Undae](https://science.nasa.gov/photojournal/pj-olympia-undae-33/). Dark dune ridges cross lighter interdune patches as in [HiRISE PSP_001736_2605](https://www.uahirise.org/PSP_001736_2605).
+* **16–22 s** — [Korolev crater](https://www.esa.int/media/flight-over-korolev-crater-on-mars) and its water ice deposit.
+* **22–28 s** — A fictional return to the dunes. The compressed sunset takes its blue halo from [Curiosity’s observations at Gale](https://science.nasa.gov/resource/sunset-in-mars-gale-crater/).
+
+The MOLA archive above supplied MEGT88N000HB, 090HB, 180HB and 270HB (128 samples per degree) for the cap, canyon and crater. Relief is exaggerated by 4.4×, 5.6× and 4.2× respectively. The unsampled center above 88° N is artistically filled. All ice boundaries, atmospheric effects and fine textures are illustrative. Music and sound design are synthesized.

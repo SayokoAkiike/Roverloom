@@ -49,3 +49,4 @@
 
 # Small startup film must play from a plain checkout without an LFS download.
 unreal/Content/Movies/Arrival.mp4 -filter -diff -merge -text
+unreal/Content/Movies/Borealis.mp4 -filter -diff -merge -text
