@@ -46,3 +46,6 @@
 *.ogg filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.mov filter=lfs diff=lfs merge=lfs -text
+
+# Small startup film must play from a plain checkout without an LFS download.
+unreal/Content/Movies/Arrival.mp4 -filter -diff -merge -text

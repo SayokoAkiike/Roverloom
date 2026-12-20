@@ -8,6 +8,8 @@ A simulation and benchmarking platform for autonomous rover agents. Compare agen
 
 *Unreal Engine 5.8.4 screenshot. Terrain: NASA/JPL/University of Arizona; materials: Poly Haven (CC0). The level and textures are outside Git. [Capture details](docs/results/gale-effects/README.md).*
 
+[Watch the 28-second Mars opening](unreal/Content/Movies/Arrival.mp4) · [Imagery, terrain and credits](docs/opening.md)
+
 **Pre-alpha.** The Python simulator supports custom agents and rovers, manual driving, offline leagues, scoring, and replay. The Unreal client is experimental; the quick start below runs the Python simulator. LLM integration and online competitions: **Not started**. Physics models are simplified and have not been validated.
 
 ## Quick start
